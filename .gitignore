@@ -1,0 +1,62 @@
+# Virtual Environment
+
+
+venv/
+.env
+__pycache__/
+
+data/raw/promptsphere_ai_v2.csv
+# Environment Variables
+
+.env
+
+# Python Cache
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# Logs
+
+logs/
+*.log
+
+# VS Code
+
+.vscode/
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# Build Files
+
+build/
+dist/
+*.egg-info/
+
+# Power BI Auto Recovery
+
+*.tmp
+
+# Databricks
+
+.databricks/
+
+# Python Testing
+
+.pytest_cache/
+
+# SQLite
+
+*.sqlite3
+
+# Local Config
+
+config_local.py
